@@ -1,35 +1,47 @@
-MAKEIT3D — Website package
+MAKEIT3D — نسخه انتشار برای GitHub Pages
+========================================
 
-Included:
-- index.html: Persian, RTL website pages and sections
-- style.css: responsive black/orange/silver design
-- script.js: mobile navigation behavior
-- logo-main.png and logo-wordmark.png: supplied MakeIt3D logo crops
-- favicon.png: browser tab icon
+این بسته برای جایگزینی فایل‌های نسخه فعلی همین مخزن آماده شده است:
+https://latayefi.github.io/makeit3d-3d-printing-birjand/
 
-Current features:
-- Home / service overview
-- 3D printing, 3D design and custom part services
-- Order process
-- Portfolio introduction linking to Instagram
-- About section
-- Contact section
-- Telegram order links: https://t.me/MAKEIT3D_BIR
-- Instagram link: https://www.instagram.com/makeit3d.bir/
-- Responsive mobile menu
+محتویات
+-------
+index.html                  صفحه اصلی فارسی و راست‌چین
+style.css                   طراحی واکنش‌گرا
+script.js                   منوی موبایل، اعتبارسنجی و تحویل درخواست به تلگرام/ایمیل
+assets/makeit3d-logo.jpg    فایل اصلی لوگوی ارسالی شما (بدون برش یا بازطراحی)
+robots.txt                  تنظیم خزنده‌ها با نشانی واقعی
+sitemap.xml                 نقشه سایت با نشانی واقعی
+.nojekyll                   جلوگیری از پردازش Jekyll در GitHub Pages
+AUDIT_REPORT.md             گزارش بررسی و تست‌های این نسخه
 
-Important:
-- This is a static website. It has no paid hosting dependency, database, shopping cart, or price calculator.
-- The portfolio panels are visual placeholders, not actual customer projects. Replace them with your own approved product photos when ready.
-- The website is not yet published on the internet. Publishing requires signing in to a free hosting account.
+نحوه انتشار روی سایت فعلی
+-------------------------
+1) ZIP را روی کامپیوتر استخراج کنید.
+2) وارد مخزن GitHub مربوط به سایت فعلی شوید:
+   https://github.com/latayefi/makeit3d-3d-printing-birjand
+3) فایل‌ها و پوشه‌های داخل ZIP را در ریشه مخزن بارگذاری کنید و نسخه‌های قبلی را جایگزین کنید.
+   مهم: پوشه assets را نیز کامل بارگذاری کنید؛ لوگوی صفحه داخل آن قرار دارد.
+4) Commit changes را بزنید. اگر GitHub Pages از شاخه main و پوشه /(root) منتشر می‌شود،
+   با ثبت تغییرات، انتشار خودکار انجام می‌شود.
+5) پس از انتشار، نشانی زیر را در مرورگر باز کنید:
+   https://latayefi.github.io/makeit3d-3d-printing-birjand/
+6) برای رفع کش، یک بار Ctrl+F5 بزنید یا صفحه را در پنجره ناشناس باز کنید.
 
-Publish free with GitHub Pages:
-1. Sign in to GitHub and create a new PUBLIC repository, for example: makeit3d-site
-2. Upload every file in this ZIP to the repository root (not inside another folder).
-3. Open repository Settings > Pages.
-4. Under Build and deployment, choose Deploy from a branch.
-5. Select branch main and folder /(root), then Save.
-6. Wait for GitHub Pages to publish. The resulting address will appear on the Pages screen.
+وضعیت فرم سفارش
+----------------
+فرم به بک‌اند یا پایگاه‌داده متصل نیست؛ این یک محدودیت ذاتی بسته استاتیک GitHub Pages است.
+با زدن دکمه اصلی، متن درخواست اعتبارسنجی و در کلیپ‌بورد کپی می‌شود و گفت‌وگوی تلگرام
+MAKEIT3D باز می‌شود. مشتری باید متن را در گفت‌وگو جای‌گذاری کند و فایل/تصویر را دستی پیوست
+کند. گزینه ایمیل نیز برنامه ایمیل کاربر را با متن آماده باز می‌کند. اگر کپی خودکار در مرورگر
+در دسترس نباشد، متن در کادر جایگزین نمایش داده و انتخاب می‌شود.
 
-You can also use Cloudflare Pages with the same static files.
-Google Fonts are loaded online; system fonts are used as fallback.
+برای ذخیره خودکار درخواست‌ها یا دریافت فایل‌ها بدون اقدام دستی، به بک‌اند یا سرویس فرم نیاز است.
+در این بسته هیچ ارسال یا ذخیره‌سازی پنهانی انجام نمی‌شود.
+
+اطلاعات تماس
+------------
+ایمیل: makeit3d.bir@gmail.com
+تلفن: 09213211014
+اینستاگرام: https://www.instagram.com/makeit3d.bir/
+تلگرام: https://t.me/MAKEIT3D_BIR
